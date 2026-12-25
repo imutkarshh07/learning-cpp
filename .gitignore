@@ -1,9 +1,10 @@
-# macOS
+# macOS / Apple metadata
 .DS_Store
 .AppleDouble
 .LSOverride
+._*
 
-# Windows
+# Windows metadata
 Thumbs.db
 Desktop.ini
 
@@ -16,3 +17,22 @@ Desktop.ini
 
 # clang debug symbol bundles
 *.dSYM/
+
+# build directories
+build/
+cmake-build-*/
+
+# C/C++ build outputs
+a.out
+*.out
+*.exe
+*.o
+*.obj
+/01_varconst/main
+/02_Primitives/modifier
+/02_Primitives/string
+/02_Primitives/tempCodeRunnerFile
+/02_Primitives/userInput
+/practisingcpp/challenge1
+/practisingcpp/challenge2
+/practisingcpp/challenge3
